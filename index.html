@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loan Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Smart Loan Calculator</h1>
+
+<input type="number" id="amount" placeholder="Enter Loan Amount">
+
+<input type="number" id="interest">
+
+<label>
+Interest Rate:
+<span id="interestValue">10</span>%
+</label>
+
+<input type="range"
+id="interestSlider"
+min="1"
+max="30"
+value="10"
+oninput="updateInterest(this.value)">
+
+<input type="number" id="months" placeholder="Enter Months">
+
+<button onclick="calculateLoan()">Calculate</button>
+
+<button onclick="resetFields()">Reset</button>
+
+<button onclick="toggleDarkMode()">Dark Mode</button>
+
+<br><br>
+
+<label>Interest Rate: <span id="interestValue">10</span>%</label>
+
+<input type="range"
+id="interestSlider"
+min="1"
+max="30"
+value="10"
+oninput="updateInterest(this.value)">
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
